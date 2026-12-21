@@ -11,6 +11,7 @@ It can be displayed on a Christmas tree as a Rem/anime theme ornament to mesmeri
 
 # BOM:
 <img width="1007" height="442" alt="Screenshot 2026-12-21 012420" src="https://github.com/user-attachments/assets/5a4e7a17-1d27-4948-aef5-6f9589b619a9" />
+Cost: $18.02
 
 # Schematic:
 <img width="977" height="695" alt="image" src="https://github.com/user-attachments/assets/64f74679-6a5e-476f-acdd-6d29217ab955" />
